@@ -1,112 +1,157 @@
 import React from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faXTwitter } from "@fortawesome/free-brands-svg-icons";
+import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
+import { faInstagram } from "@fortawesome/free-brands-svg-icons";
+import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { faFacebook } from "@fortawesome/free-brands-svg-icons";
+import { faYoutube } from "@fortawesome/free-brands-svg-icons";
+import { faTelegram } from "@fortawesome/free-brands-svg-icons";
+import "../../src/assets/Footer/anchor.css";
 
 function Footer() {
   return (
-    <footer style={{ backgroundColor: "rgb(250, 250, 250)" }}>
-      <div className="container border-top mt-5">
+    <footer style={{ backgroundColor: "#fff" }}>
+      <div
+        className="container border-top mt-5"
+        style={{ backgroundColor: "#fff" }}
+      >
         <div className="row mt-5">
           <div className="col">
-            <img src="media/logo.svg" style={{ width: "50%" }} alt="logo" />
+            <img
+              src="media/logo.png"
+              alt="logo"
+              style={{ width: "20%" }}
+            />
             <p>
               &copy; 2010 - 2024, Not Zerodha Broking Ltd. All rights reserved.
             </p>
+            <div className="row">
+              <p>
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faXTwitter} />
+                </a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faFacebook} />
+                </a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faInstagram} />
+                </a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faLinkedin} />
+                </a>
+              </p>
+            </div>
+            <br />
+
+            <div className="row">
+              <p>
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faWhatsapp} />
+                </a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faYoutube} />
+                </a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/" style={{ color: "black" }}>
+                  <FontAwesomeIcon icon={faTelegram} />
+                </a>
+              </p>
+            </div>
+
+            <div className="row">
+              <div className="col-6">
+                <img src="media/googlePlayBadge.svg" alt="" />
+              </div>
+              <div className="col-6">
+                <img src="media/appstoreBadge.svg" alt="" />
+              </div>
+            </div>
           </div>
           <div className="col">
-            <p className="fs-5">Company</p>
-            <a href="/" className="text-decoration-none text-muted">
+            <p>Company</p>
+            <a href="/" className="anchor-change">
               About
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Products
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Pricing
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Referral programme
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Careers
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Zerodha.tech
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Press & media
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Zerodha cares (CSR)
             </a>
             <br />
-            <br />
           </div>
           <div className="col">
-            <p className="fs-5">Support</p>
-            <a href="/" className="text-decoration-none text-muted">
+            <p>Support</p>
+            <a href="/" className="anchor-change">
               Contact
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Support portal
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Z-Connect blog
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               List of charges
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Downloads & resources
             </a>
             <br />
-            <br />
           </div>
           <div className="col">
-            <p className="fs-5">Account</p>
-            <a href="/" className="text-decoration-none text-muted">
+            <p>Account</p>
+            <a href="/" className="anchor-change">
               Open an account
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               Fund transfer
             </a>
             <br />
-            <br />
-            <a href="/" className="text-decoration-none text-muted">
+            <a href="/" className="anchor-change">
               60 day challenge
             </a>
-            <br />
             <br />
           </div>
         </div>
         <div className="mt-5 text-muted" style={{ fontSize: "14px" }}>
           <p>
-            Zerodha Broking Ltd.: Member of NSE​ &​ BSE – SEBI Registration no.:
+            Zerodha Broking Ltd.: Member of NSE & BSE - SEBI Registration no.:
             INZ000031633 CDSL: Depository services through Zerodha Securities
-            Pvt. Ltd. – SEBI Registration no.: IN-DP-100-2015 Commodity Trading
-            through Zerodha Commodities Pvt. Ltd. MCX: 46025 – SEBI Registration
+            Pvt. Ltd. - SEBI Registration no.: IN-DP-100-2015 Commodity Trading
+            through Zerodha Commodities Pvt. Ltd. MCX: 46025 - SEBI Registration
             no.: INZ000038238 Registered Address: Zerodha Broking Ltd.,
             #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School,
             J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any
@@ -146,39 +191,6 @@ function Footer() {
             claiming to be part of Zerodha and offering such services, please
             create a ticket here.
           </p>
-        </div>
-        <div className="row p-3 text-center justify-content-center">
-          <div className="col-12 px-4 d-flex justify-content-center">
-            <div className="d-flex overflow-auto white-space-nowrap">
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                NSE
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                BSE
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                MCX
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                Terms & conditions
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                Policies & procedures
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                Privacy policy
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                Disclosure
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                For investor's attention
-              </a>
-              <a className="mx-2 text-decoration-none text-muted" href="/">
-                Investor charter
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </footer>

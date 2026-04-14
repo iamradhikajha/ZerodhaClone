@@ -1,0 +1,8 @@
+.anchor-change {
+  text-decoration: none; /* remove underline */
+  color: black; /* default color */
+}
+
+.anchor-change:hover {
+  color: #0474c4; /* change on hover */
+}
